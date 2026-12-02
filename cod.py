@@ -6,7 +6,7 @@ speed (0)
 bgcolor("black")
 hideturtle()
 
-def dibujar_petalos():
+def dibujar_p():
     goto(0, -40)
     for i in range(16):
         for j in range(18):
@@ -19,7 +19,7 @@ def dibujar_petalos():
             rt(180)
         circle(40, 24)
 
-def dibujar_centro():
+def dibujar_cen():
     color("black")
     shape("turtle")
     fillcolor("brown")
@@ -35,7 +35,7 @@ def dibujar_centro():
         pendown()
         stamp()
 
-def dibujar_tallo():
+def dibujar_t():
             penup()
             goto(0, -40)
             pendown()
@@ -51,8 +51,28 @@ def dibujar_tallo():
             fd(10)
             end_fill()
 
-dibujar_tallo()
-dibujar_centro()
-dibujar_petalos()
+def dibujar_c_t():
+     penup()
+     goto(100, 220)
+     color("Black")
+     begin_fill()
+     for _ in range(2):
+          fd(300)
+          rt(90)
+          fd(50)
+          rt(90)
+end_fill()
+penup()
+goto(0, 230)
+pendown()
+color("white")
+write("💛 PARA EL AMOR DE MI VIDA 🌻",
+      font=("Arial", 50, "bold"),
+      align= "center")
+
+dibujar_c_t()
+dibujar_t()
+dibujar_cen()
+dibujar_p()
 
 done() 
